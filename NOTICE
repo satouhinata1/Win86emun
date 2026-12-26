@@ -1,0 +1,14 @@
+Win86emun
+=========
+
+This repository is a maintained fork of Win86emu, originally written by
+mamaich and previously hosted by MakiseKurisu
+(https://github.com/MakiseKurisu/Win86emu).
+
+The original Win86emu code was published without an explicit license.
+All rights in the original code remain with its respective authors.
+
+Modifications and additions made in this fork by satouhinata1 are
+licensed under the GNU General Public License v3.0; see the LICENSE
+file in this repository. This NOTICE does not relicense the original
+code, and no claim is made over the original authors' rights.
